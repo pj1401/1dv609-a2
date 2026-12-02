@@ -23,8 +23,15 @@ Ett internetforum som körs på serversidan.
 
 ## Testnings strategi
 
- - Automatiska tester
-   - Instruktioner: [Contributing.md#contributing-code](https://github.com/flaskbb/flaskbb/blob/master/CONTRIBUTING.md#contributing-code)
-   - Använder `pytest`.
-   - Testerna finns i `/tests`.
-   - Körs med `make test` eller `uv run pytest`.
+Genomförda tester: [TEST_REPORT.md](./TEST_REPORT.md)
+
+### Automatiska tester
+
+ - Instruktioner: [Contributing.md#contributing-code](https://github.com/flaskbb/flaskbb/blob/master/CONTRIBUTING.md#contributing-code)
+ - Använder `pytest`.
+ - Testerna finns i `/tests`.
+ - Körs med `make test` eller `uv run pytest`.
+
+### Manuella tester
+
+Manuella tester finns inte formellt dokumenterat. Men manuell testning kan ske utifrån listan av features.
