@@ -12,14 +12,28 @@ Valt projekt: [FlaskBB](https://github.com/flaskbb/flaskbb)
 | Repo | [GitHub](https://github.com/flaskbb/flaskbb) |
 | Docs | [documentation](https://flaskbb.readthedocs.io/en/latest/) |
 | Webbplats | [flaskbb.com](https://flaskbb.com/) |
+| FlaskBB forum i produktion | [forums.flaskbb.com](https://forums.flaskbb.com/) |
 
 Ett internetforum som körs på serversidan.
+
+Några funktioner:
+
+- Organisera inlägg i kategorier
+- Skapa inlägg i markdown
+- Användare kan ladda upp egna profilbilder
+- Gruppbaserad åtkomst (admin, member)
+- Adminpanel
+- Design: Använd något av dem existerande teman eller skapa ett eget
 
 ## Krav
 
 [Features](https://github.com/flaskbb/flaskbb#features)
 
 ## Utveckling
+
+Projektet började september 2013. Första releasen `v1.0` släpptes maj 2017.
+Mellan september 2021 (`v2.1`) och februari 2026 (`v2.2`) var det en paus mellan releases.
+`v3.0` släpptes i november 2026.
 
 ## Testnings strategi
 
@@ -31,7 +45,8 @@ Genomförda tester: [TEST_REPORT.md](./TEST_REPORT.md)
  - Använder `pytest`.
  - Testerna finns i `/tests`.
  - Körs med `make test` eller `uv run pytest`.
+ - För att skapa JUnitXML fil kör `uv run pytest --junit-xml=test-results.xml`
 
 ### Manuella tester
 
-Manuella tester finns inte formellt dokumenterat. Men manuell testning kan ske utifrån listan av features.
+Manuella tester finns inte formellt dokumenterat. Men manuell testning sker utifrån listan av features.
