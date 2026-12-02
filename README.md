@@ -14,7 +14,7 @@ Valt projekt: [FlaskBB](https://github.com/flaskbb/flaskbb)
 | Webbplats | [flaskbb.com](https://flaskbb.com/) |
 | FlaskBB forum i produktion | [forums.flaskbb.com](https://forums.flaskbb.com/) |
 
-Ett internetforum som körs på serversidan.
+Ett internetforum som körs på serversidan. Det är skrivet i Python och använder Flask.
 
 Några funktioner:
 
@@ -24,6 +24,16 @@ Några funktioner:
 - Gruppbaserad åtkomst (admin, member)
 - Adminpanel
 - Design: Använd något av dem existerande teman eller skapa ett eget
+
+**Stack**
+
+|  |  |
+| --- | --- |
+| Språk | Python |
+| Ramverk | Flask, Jinja |
+| Databas | PostgreSQL |
+| Testramverk | pytest |
+| Produktion | Docker Compose: [Docker Deployment](https://flaskbb.readthedocs.io/en/latest/production/docker/), Manuellt: [Production & Deployment](https://flaskbb.readthedocs.io/en/latest/production/deployment/) |
 
 ## Krav
 
