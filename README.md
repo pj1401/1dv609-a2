@@ -42,8 +42,11 @@ Några funktioner:
 ## Utveckling
 
 Projektet började september 2013. Första releasen `v1.0` släpptes maj 2017.
-Mellan september 2021 (`v2.1`) och februari 2026 (`v2.2`) var det en paus mellan releases.
+Mellan september 2021 (`v2.1`) och februari 2026 (`v2.2`) var det en paus mellan releases.<br>
 `v3.0` släpptes i november 2026.
+
+`v3.0` hade en att-göra-lista. Just nu finns ingen ny lista.
+Inga nya issues. Men gamla issues har stängts i år, så jag antar att gamla issues är planerade att avslutas.
 
 ## Testnings strategi
 
@@ -56,6 +59,7 @@ Genomförda tester: [TEST_REPORT.md](./TEST_REPORT.md)
  - Testerna finns i `/tests`.
  - Körs med `make test` eller `uv run pytest`.
  - För att skapa JUnitXML fil kör `uv run pytest --junit-xml=test-results.xml`
+ - Körs på pull requests or när `master` branch uppdateras.
 
 ### Manuella tester
 
